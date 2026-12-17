@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRIMEIRA IMPRESSÃO - Gráfica | Despachante | Informática</title>
+<style>
+*{box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{margin:0;background:#f8f9fa;color:#222}
+header{background:url('https://images.unsplash.com/photo-1561070791-2526d30994b5?w=1200&q=80') center/cover;position:relative;text-align:center;padding:0}
+header::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.75),rgba(0,0,0,.85))}
+.header-in{position:relative;z-index:2;padding:14px 12px 12px}
+header img{width:110px;background:#fff;border-radius:14px;padding:6px;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+header h1{margin:6px 0 0;color:#f5b301;font-size:20px;letter-spacing:1px;line-height:1}
+header .slogan{color:#fff;font-size:11px;letter-spacing:2px;margin:3px 0 8px;font-weight:700}
+.servicos{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:8px 0}
+.servicos span{background:rgba(255,255,255,.95);color:#111;padding:6px 10px;border-radius:20px;font-size:12px;font-weight:800}
+.servicos span b{color:#111}
+.info-top{color:#fff;font-size:12px;line-height:1.4;opacity:.95}
+.info-top b{color:#f5b301}
+.top-btns{display:flex;gap:6px;justify-content:center;margin-top:10px;flex-wrap:wrap}
+.top-btns a,.top-btns button{flex:1;max-width:200px;text-decoration:none;text-align:center;padding:10px;border-radius:25px;font-weight:bold;font-size:13px;border:0;cursor:pointer}
+.wpp{background:#25D366;color:#fff}
+.ligar{background:#f5b301;color:#111}
+.share{background:#fff;color:#111}
+.hero{background:#111;color:#fff;text-align:center;padding:14px}
+.hero h2{margin:0;font-size:18px;color:#f5b301}
+.hero p{margin:4px 0 0;font-size:13px;opacity:.9}
+.search{max-width:700px;margin:12px auto;padding:0 12px}
+.search input{width:100%;padding:13px 16px;border-radius:30px;border:1px solid #ddd;font-size:14px}
+.cats{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:4px 12px 10px;position:sticky;top:0;background:#f8f9fa;z-index:10}
+.cats button{border:0;padding:11px 16px;border-radius:25px;background:#fff;box-shadow:0 1px 5px rgba(0,0,0,.08);font-weight:bold;cursor:pointer;font-size:14px}
+.cats button.active{background:#111;color:#f5b301}
+.grid{max-width:1100px;margin:auto;padding:0 12px 30px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.07);display:flex;flex-direction:column}
+.card img{width:100%;height:170px;object-fit:cover}
+.card-body{padding:14px;flex:1;display:flex;flex-direction:column}
+.badge{display:inline-block;font-size:11px;font-weight:bold;padding:4px 8px;border-radius:20px;margin-bottom:8px;width:fit-content}
+.grafica{background:#fff3cd;color:#7a5a00}.desp{background:#ffe4e6;color:#991b1b}.info{background:#dbeafe;color:#1e40af}
+.card h3{margin:0;font-size:17px}
+.card p{font-size:13px;color:#666;line-height:1.5;margin:8px 0;flex:1}
+.price{font-size:20px;font-weight:800;margin:6px 0}
+.price small{font-size:12px;color:#888;font-weight:400}
+.card-btns{display:flex;gap:6px}
+.card-btns a{flex:1;padding:11px;border-radius:10px;font-weight:bold;text-decoration:none;text-align:center;font-size:13px}
+.btn-pedir{background:#25D366;color:#fff}
+.btn-os{background:#111;color:#f5b301}
+.destaque{border:2px solid #f5b301;position:relative}
+.destaque::before{content:"🔥 MAIS VENDIDO";position:absolute;top:10px;left:10px;background:#f5b301;color:#111;font-size:11px;font-weight:800;padding:5px 8px;border-radius:20px;z-index:2}
+section.titulo{max-width:1100px;margin:14px auto 10px;padding:0 12px}
+section.titulo h2{margin:0;font-size:19px}
+section.titulo p{margin:4px 0;color:#666;font-size:13px}
+footer{background:#111;color:#fff;text-align:center;padding:20px 14px;line-height:1.7;font-size:13px}
+footer b{color:#f5b301}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.card img{height:190px} header img{width:95px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="header-in">
+<img src="logo.png" alt="PRIMEIRA IMPRESSÃO">
+<h1>PRIMEIRA IMPRESSÃO</h1>
+<div class="slogan">SOLUÇÕES INTELIGENTES</div>
+<div class="servicos">
+<span>🖨️ GRÁFICA</span><span>🚗 DESPACHANTE</span><span>💻 INFORMÁTICA</span>
+</div>
+<div class="info-top">📍 Estrada do Aderno, 56 - Vila Américo - Carapicuíba - SP &nbsp;•&nbsp; <b>📞 (11) 96641-0154</b></div>
+<div class="top-btns">
+<a class="wpp" href="https://wa.me/5511966410154?text=Ol%C3%A1!%20Vim%20pela%20vitrine%20e%20quero%20um%20or%C3%A7amento" target="_blank">💬 WhatsApp</a>
+<a class="ligar" href="tel:+5511966410154">📞 Ligar</a>
+<button class="share" onclick="compartilhar()">📤 Compartilhar</button>
+</div>
+</div>
+</header>
+
+<div class="hero"><h2>O que você precisa hoje?</h2><p>Escolha a categoria, veja foto, preço e peça direto no WhatsApp.</p></div>
+
+<div class="search"><input id="busca" placeholder="🔍 Buscar: banner, licenciamento, formatação, flyer..." oninput="filtrar()"></div>
+
+<div class="cats">
+<button onclick="setCat('todos')" id="btn-todos" class="active">✨ Todos</button>
+<button onclick="setCat('Gráfica')" id="btn-Gráfica">🖨️ Gráfica</button>
+<button onclick="setCat('Despachante')" id="btn-Despachante">🚗 Despachante</button>
+<button onclick="setCat('Informática')" id="btn-Informática">💻 Informática</button>
+</div>
+
+<section class="titulo"><h2 id="tituloCat">✨ Todos os Serviços</h2><p>Clique em PEDIR e já manda o pedido pronto no WhatsApp.</p></section>
+<div class="grid" id="grid"></div>
+
+<footer><b>PRIMEIRA IMPRESSÃO - Soluções Inteligentes</b><br>📍 Estrada do Aderno, 56 - Vila Américo - Carapicuíba - SP<br>📞 (11) 96641-0154 • 💬 WhatsApp: (11) 96641-0154<br>🖨️ Gráfica • 🚗 Despachante • 💻 Informática<br><small>Orçamento sem compromisso • Atendimento rápido</small></footer>
+
+<script>
+const WHATS = "5511966410154";
+let catAtual = 'todos';
+const produtos = [
+  {cat:'Gráfica', nome:'Banner 100x70cm', preco:85, desc:'Banner em lona 440g com acabamento, bastão e corda. Perfeito para fachada, promoção, aniversário e igreja. Pronto em poucas horas!', img:'https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&q=80', destaque:true},
+  {cat:'Gráfica', nome:'Banner por m²', preco:65, desc:'Banner personalizado no tamanho que você quiser. Lona de alta qualidade, impressão viva e durável.', img:'https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=800&q=80'},
+  {cat:'Gráfica', nome:'Flyer / Panfleto 100 un', preco:80, desc:'100 flyers em papel couchê, frente e verso, colorido. Ótimo para divulgar sua loja e promoção no bairro.', img:'https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?w=800&q=80'},
+  {cat:'Gráfica', nome:'Flyer 500 un', preco:180, desc:'500 flyers com qualidade profissional. Entrega rápida.', img:'https://images.unsplash.com/photo-1626785774573-4b799315345d?w=800&q=80'},
+  {cat:'Gráfica', nome:'Flyer 1000 un', preco:280, desc:'1000 flyers para divulgar em grande quantidade. Melhor custo-benefício.', img:'https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=800&q=80'},
+  {cat:'Gráfica', nome:'Cartão de Visita 100 un', preco:60, desc:'100 cartões frente e verso, papel firme e impressão nítida.', img:'https://images.unsplash.com/photo-1589041127168-9b1915731dc3?w=800&q=80'},
+  {cat:'Gráfica', nome:'Cartão de Visita 500 un', preco:120, desc:'500 cartões para distribuir sem medo. Qualidade premium.', img:'https://images.unsplash.com/photo-1603484477859-abe6a8e6d4b9?w=800&q=80'},
+  {cat:'Gráfica', nome:'Adesivo Vinil por m²', preco:90, desc:'Adesivo resistente para vitrine, moto, carro, parede e embalagem. Com recorte personalizado.', img:'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&q=80'},
+  {cat:'Gráfica', nome:'Xerox / Impressão P&B', preco:1, desc:'Cópia e impressão em preto e branco, folha A4. Rápido e na hora.', img:'https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?w=800&q=80'},
+  {cat:'Gráfica', nome:'Impressão Colorida', preco:2.5, desc:'Impressão colorida A4 com cores vivas. Documentos, trabalhos e fotos.', img:'https://images.unsplash.com/photo-1562564055-71e051d33c19?w=800&q=80'},
+  {cat:'Gráfica', nome:'Encadernação', preco:15, desc:'Encadernação com espiral e capa transparente. Até 100 folhas.', img:'https://images.unsplash.com/photo-1544816155-12df9643f363?w=800&q=80'},
+  {cat:'Gráfica', nome:'Plastificação', preco:8, desc:'Plastificação A4 para proteger documento, certificado e cardápio.', img:'https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=800&q=80'},
+  {cat:'Despachante', nome:'Licenciamento Anual', preco:100, desc:'Fazemos seu licenciamento completo, sem fila e sem dor de cabeça. Consultamos débitos e deixamos tudo em dia.', img:'https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=800&q=80', destaque:true},
+  {cat:'Despachante', nome:'Transferência de Veículo', preco:250, desc:'Transferência rápida e segura. Cuidamos de toda documentação.', img:'https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80'},
+  {cat:'Despachante', nome:'1º Emplacamento', preco:300, desc:'Comprou carro ou moto zero? Fazemos o primeiro emplacamento completo.', img:'https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=800&q=80'},
+  {cat:'Despachante', nome:'2ª Via CRV / CRLV', preco:180, desc:'Perdeu o documento? Emitimos a 2ª via com agilidade e sem burocracia.', img:'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80'},
+  {cat:'Despachante', nome:'Baixa de Veículo', preco:200, desc:'Baixa de veículo, sucata ou sinistro. Resolvemos tudo pra você.', img:'https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=800&q=80'},
+  {cat:'Despachante', nome:'Consulta Débitos / Multas', preco:30, desc:'Descubra na hora se seu veículo tem multa ou débito. Consulta rápida.', img:'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=80'},
+  {cat:'Informática', nome:'Formatação + Backup', preco:150, desc:'PC / notebook lento? Formatamos, fazemos backup e deixamos ele novo e rápido.', img:'https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=800&q=80', destaque:true},
+  {cat:'Informática', nome:'Limpeza + Pasta Térmica', preco:120, desc:'Notebook esquentando e desligando? Limpeza interna completa e troca da pasta térmica.', img:'https://images.unsplash.com/photo-1591488320449-011701bb6704?w=800&q=80'},
+  {cat:'Informática', nome:'Troca de Tela Notebook', preco:350, desc:'Tela quebrada? Trocamos com peça de qualidade e garantia.', img:'https://images.unsplash.com/photo-1588508065123-287b28e013da?w=800&q=80'},
+  {cat:'Informática', nome:'Troca de Bateria Notebook', preco:100, desc:'Bateria viciada? Trocamos e seu notebook volta a durar horas. Mão de obra.', img:'https://images.unsplash.com/photo-1618410320928-25228d811631?w=800&q=80'},
+  {cat:'Informática', nome:'Instalação SSD / Memória', preco:80, desc:'Quer PC 10x mais rápido? Instalamos SSD e memória. Liga em segundos.', img:'https://images.unsplash.com/photo-1591488320449-011701bb6704?w=800&q=80'},
+  {cat:'Informática', nome:'Remoção de Vírus', preco:100, desc:'PC cheio de vírus e travando? Removemos tudo e protegemos seu computador.', img:'https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&q=80'},
+  {cat:'Informática', nome:'Instalação Impressora / Rede', preco:80, desc:'Instalamos impressora, Wi-Fi e rede. Deixamos tudo funcionando.', img:'https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?w=800&q=80'},
+];
+function fmt(v){ return v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'}) }
+function setCat(c){ catAtual=c; document.querySelectorAll('.cats button').forEach(b=>b.classList.remove('active')); document.getElementById('btn-'+c).classList.add('active'); filtrar(); }
+function filtrar(){
+  let busca=(document.getElementById('busca').value||'').toLowerCase();
+  let lista=produtos.filter(p=> (catAtual==='todos'||p.cat===catAtual) && (p.nome.toLowerCase().includes(busca) || p.desc.toLowerCase().includes(busca)));
+  document.getElementById('tituloCat').textContent = catAtual==='todos' ? `✨ Todos os Serviços (${lista.length})` : catAtual==='Gráfica' ? `🖨️ Gráfica (${lista.length})` : catAtual==='Despachante' ? `🚗 Despachante (${lista.length})` : `💻 Informática (${lista.length})`;
+  document.getElementById('grid').innerHTML = lista.map(p=>{
+    let badgeClass = p.cat==='Gráfica'?'grafica':p.cat==='Despachante'?'desp':'info';
+    let msg = encodeURIComponent(`Olá! Vim pela vitrine e quero: ${p.nome} - ${fmt(p.preco)}\nPode me passar mais detalhes?`);
+    return `<div class="card ${p.destaque?'destaque':''}"><img src="${p.img}" alt="${p.nome}" loading="lazy"><div class="card-body"><span class="badge ${badgeClass}">${p.cat==='Gráfica'?'🖨️ GRÁFICA':p.cat==='Despachante'?'🚗 DESPACHANTE':'💻 INFORMÁTICA'}</span><h3>${p.nome}</h3><p>${p.desc}</p><div class="price">${fmt(p.preco)} <small>${p.preco<10?'por unidade':'a partir de'}</small></div><div class="card-btns"><a class="btn-pedir" href="https://wa.me/${WHATS}?text=${msg}" target="_blank">💬 Pedir Agora</a><a class="btn-os" href="https://wa.me/${WHATS}?text=${msg}" target="_blank">Orçamento</a></div></div></div>`;
+  }).join('') || '<p style="text-align:center;padding:20px">Nenhum produto encontrado.</p>';
+}
+function compartilhar(){
+  let texto = `PRIMEIRA IMPRESSÃO - Soluções Inteligentes\n🖨️ Gráfica • 🚗 Despachante • 💻 Informática\n📍 Estrada do Aderno, 56 - Vila Américo - Carapicuíba - SP\n📞 (11) 96641-0154\nVeja nossa vitrine com fotos e preços!`;
+  if(navigator.share){ navigator.share({title:'PRIMEIRA IMPRESSÃO', text:texto, url:location.href}); }
+  else { let url = `https://wa.me/?text=${encodeURIComponent(texto + '\n' + location.href)}`; window.open(url,'_blank'); }
+}
+filtrar();
+</script>
+</body>
+</html>
